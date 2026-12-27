@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hi, I'm Shivansh Jaiswal 👋
 
-<!--
-**shivanshjaiswal0/shivanshjaiswal0** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Full Stack Developer & AI Engineer
+B.Tech CSE, Batch 2022. I build web apps and AI-powered tools.
 
-Here are some ideas to get you started:
+🚀 **Open to internships and jobs**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Tech I use
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
+![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
+
+## Connect with me
+[Email](mailto:you@example.com) | [LinkedIn](https://linkedin.com/in/your-id)
