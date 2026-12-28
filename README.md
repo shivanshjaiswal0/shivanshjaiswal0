@@ -13,4 +13,4 @@ B.Tech CSE, Batch 2022. I build web apps and AI-powered tools.
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
 
 ## Connect with me
-[Email](mailto:you@example.com) | [LinkedIn](https://linkedin.com/in/your-id)
+[Email](shivanshjaiswal814@gmail.com) | [LinkedIn](https://linkedin.com/in/shivanshjaiswal)
