@@ -9,7 +9,7 @@ B.Tech CSE, Batch 2022. I build web apps and AI-powered tools.
 🚀 **Open to internships and jobs**
  
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:shivanshjaiswal814@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://linkedin.com/in/shivanshjaiswal)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/shivansh-jaiswal-shx01/)
  
 </div>
  
